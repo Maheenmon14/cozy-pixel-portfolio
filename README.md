@@ -7,5 +7,3 @@ This is a standalone GitHub Pages deployment repository containing the generated
 The site is served from the root of the main branch. The .nojekyll file lets GitHub Pages serve the compiled site directly.
 
 The CV viewer is available, but the full downloadable CV has not been supplied yet.
-
-link: https://maheenmon14.github.io/cozy-pixel-portfolio/
